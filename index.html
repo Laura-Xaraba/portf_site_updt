@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Portfólio de Laura - Desenvolvedora Web e Engenheira de Software em transição de carreira." />
+  <title>Portfólio - Laura</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;400;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Header & Navigation -->
+  <header id="header">
+    <div class="container nav-container">
+      <a href="#header" class="logo">Laura_Xaraba.</a>
+
+      <nav id="navbar">
+        <ul class="nav-links">
+          <li><a href="#about">Sobre</a></li>
+          <li><a href="#resume">Resumo</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projetos</a></li>
+          <li><a href="#contact">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="mobile-menu-icon" aria-label="Menu Mobile">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero">
+      <div class="container hero-container">
+        <div class="text-hero" data-animate="fade-right">
+          <span>Olá! Eu sou a Laura</span>
+          <h1>Desenvolvedora Web</h1>
+          <p>De pedagoga para desenvolvedora web — criatividade com propósito!</p>
+          <div class="hero-buttons">
+            <a href="#contact" class="btn btn-primary">Fale Comigo</a>
+            <a href="#projects" class="btn btn-secondary">Ver Projetos</a>
+          </div>
+        </div>
+        <div class="img-hero" data-animate="fade-left">
+          <div class="img-wrapper">
+            <img src="assets/presentation-composition.png" alt="Avatar da Laura" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container about-container">
+        <div class="img-about" data-animate="fade-up">
+          <img src="assets/profile-picturev2.jpg" alt="Foto de Laura" />
+        </div>
+        <div class="content-about" data-animate="fade-up">
+          <h2 class="section-title">Sobre mim</h2>
+          <p>
+            Sou uma profissional em transição de carreira da pedagogia para a tecnologia. Estudante de
+            <strong>Engenharia de Software</strong> e <strong>Análise e Desenvolvimento de Sistemas</strong>, sou
+            apaixonada por desafios e lógica criativa.
+          </p>
+          <p>
+            Busco criar soluções web que não apenas funcionem, mas que proporcionem uma experiência agradável e
+            intuitiva aos usuários.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" class="section">
+      <div class="container">
+        <h2 class="section-title" data-animate="fade-up">Minha Jornada</h2>
+        <div class="resume-grid">
+          <div class="resume-item" data-animate="fade-up">
+            <div class="icon">
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <div class="text">
+              <h3>Educação</h3>
+              <p>Graduação em Engenharia de Software - UNINTER</p>
+            </div>
+          </div>
+
+          <div class="resume-item" data-animate="fade-up" style="transition-delay: 100ms;">
+            <div class="icon">
+              <i class="fas fa-briefcase"></i>
+            </div>
+            <div class="text">
+              <h3>Experiência</h3>
+              <p>14 meses de atuação em escolas com projetos educacionais e extensionistas.</p>
+            </div>
+          </div>
+
+          <div class="resume-item" data-animate="fade-up" style="transition-delay: 200ms;">
+            <div class="icon">
+              <i class="fas fa-users"></i>
+            </div>
+            <div class="text">
+              <h3>Soft Skills</h3>
+              <p>Comunicação, empatia, didática e trabalho em equipe.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title" data-animate="fade-up">Habilidades Técnicas</h2>
+        <div class="skills-grid">
+          <!-- Skill Items replaced with FontAwesome -->
+          <div class="skill-card" data-animate="zoom-in">
+            <i class="fab fa-html5 fa-3x" style="color: #E34F26;"></i>
+            <p>HTML5</p>
+          </div>
+          <div class="skill-card" data-animate="zoom-in" style="transition-delay: 50ms;">
+            <i class="fab fa-css3-alt fa-3x" style="color: #1572B6;"></i>
+            <p>CSS3</p>
+          </div>
+          <div class="skill-card" data-animate="zoom-in" style="transition-delay: 100ms;">
+            <i class="fab fa-js fa-3x" style="color: #F7DF1E;"></i>
+            <p>JavaScript</p>
+          </div>
+          <div class="skill-card" data-animate="zoom-in" style="transition-delay: 150ms;">
+            <i class="fab fa-git-alt fa-3x" style="color: #F05032;"></i>
+            <p>Git</p>
+          </div>
+          <div class="skill-card" data-animate="zoom-in" style="transition-delay: 200ms;">
+            <i class="fab fa-github fa-3x" style="color: #ffffff;"></i>
+            <p>GitHub</p>
+          </div>
+          <div class="skill-card" data-animate="zoom-in" style="transition-delay: 250ms;">
+            <i class="fas fa-code fa-3x" style="color: #007ACC;"></i>
+            <p>VS Code</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title" data-animate="fade-up">Meus Projetos</h2>
+        <div class="projects-grid">
+          <article class="project-card" data-animate="fade-up">
+            <div class="project-img">
+              <img src="assets/projects/devcom.png" alt="Preview do Projeto DevCom"
+                onerror="this.onerror=null; this.src='https://via.placeholder.com/400x250?text=Projeto+DevCom'" />
+              <div class="overlay">
+                <a href="https://laura-xaraba.github.io/landingpageAgencia/" target="_blank" class="btn-sm">Ver
+                  Projeto</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>DevCom</h3>
+              <p>Plataforma de comunicação para desenvolvedores.</p>
+              <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-animate="fade-up" style="transition-delay: 100ms;">
+            <div class="project-img">
+              <img src="assets/projects/moveit.png" alt="Preview do Projeto MoveIt"
+                onerror="this.onerror=null; this.src='https://via.placeholder.com/400x250?text=Projeto+MoveIt'" />
+              <div class="overlay">
+                <a href="https://laura-xaraba.github.io/moveit/" target="_blank" class="btn-sm">Ver Projeto</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>MoveIt</h3>
+              <p>App de produtividade baseado na técnica Pomodoro.</p>
+              <div class="tags">
+                <span>JS</span>
+                <span>API</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-animate="fade-up" style="transition-delay: 200ms;">
+            <div class="project-img">
+              <img src="assets/projects/tindog.png" alt="Preview do Projeto TinDog"
+                onerror="this.onerror=null; this.src='https://via.placeholder.com/400x250?text=Projeto+TinDog'" />
+              <div class="overlay">
+                <a href="https://laura-xaraba.github.io/tindog/" target="_blank" class="btn-sm">Ver Projeto</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>TinDog</h3>
+              <p>Landing page para um aplicativo de encontros para cães.</p>
+              <div class="tags">
+                <span>Bootstrap</span>
+                <span>UI/UX</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container contact-container">
+        <h2 class="section-title" data-animate="fade-up">Vamos Conversar?</h2>
+        <div class="contact-wrapper" data-animate="fade-up">
+          <a href="mailto:lauraxaraba@gmail.com" class="contact-card">
+            <div class="icon">📧</div>
+            <p>lauraxaraba@gmail.com</p>
+          </a>
+          <a href="tel:+55(16)99299-6453" class="contact-card">
+            <div class="icon">📱</div>
+            <p>(16)99299-6453</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <div class="container footer-container">
+      <p>&copy; 2026 Laura Xaraba. Feito com 💙 e código.</p>
+      <div class="social-links">
+        <a href="https://github.com/Laura-Xaraba" aria-label="Github profile" target="_blank">
+          <i class="fab fa-github fa-lg" style="color: var(--light);"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/laura-alves-xaraba" aria-label="LinkedIn profile" target="_blank">
+          <i class="fab fa-linkedin fa-lg" style="color: var(--light);"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+
+</html>
